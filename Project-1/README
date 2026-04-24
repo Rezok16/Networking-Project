@@ -1,1 +1,19 @@
+Project 1
+
+So to showcase that my CCNA has not only provided me with knowledge but applicable skills i will be 
+Developing a network in packet tracer that will include the following:
+
+- VLAN's
+    - Trunking
+    - Voice VLAN
+    - Inter VLAN routing
+- DHCP server
+- Router redundancy
+    - Hot Standby Router Protocol
+- NAT overload
+- 2 Tier topology
+- ACL's
+- Port security
+- DHCP snooping
+- All network devices will be setup for remote access
 
